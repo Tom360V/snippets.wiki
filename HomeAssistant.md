@@ -6,8 +6,7 @@
   * change passwd
   * sudo apt-get update
   * sudo apt-get upgrade
+  * sudo systemctl start install_homeassistant.service
   * [Install Samba](Samba)
-  * sudo apt-get install samba samba-common-bin
-  * update samba configuration
-    *
+  * 
 * copy configurations file (*.yaml) to homeassistant directory
