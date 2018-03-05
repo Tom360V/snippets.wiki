@@ -6,6 +6,7 @@
   * change passwd
   * sudo apt-get update
   * sudo apt-get upgrade
+  * [Install Samba](Samba)
   * sudo apt-get install samba samba-common-bin
   * update samba configuration
     *
