@@ -24,11 +24,11 @@ $ sudo nano /etc/samba/smb.conf
     writable = yes
     guest ok = yes
     public = yes
-    create mask = 0777
-    directory mask = 0777
+    create mask = 0700
+    directory mask = 0700
     force user = root
-    force create mode = 0777
-    force directory mode = 0777
+    force create mode = 0700
+    force directory mode = 0700
     hosts allow =
     
     [HOME ASSISTANT]
