@@ -7,6 +7,8 @@
   * sudo apt-get update
   * sudo apt-get upgrade
   * sudo systemctl start install_homeassistant.service
+  * sudo hassbian-config install duckdns
+  * sudo hassbian-config install mosquitto
   * [Install Samba](Samba)
   * 
 * copy configurations file (*.yaml) to homeassistant directory
