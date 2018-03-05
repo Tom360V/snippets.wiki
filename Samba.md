@@ -29,23 +29,7 @@ $ sudo nano /etc/samba/smb.conf
     force user = root
     force create mode = 0700
     force directory mode = 0700
-    hosts allow =
-    
-    [HOME ASSISTANT]
-    path = /var/opt/homeassistant
-    comment = No comment
-    browsable = yes
-    read only = no
-    valid users =
-    writable = yes
-    guest ok = yes
-    public = yes
-    create mask = 0777
-    directory mask = 0777
-    force user = root
-    force create mode = 0777
-    force directory mode = 0777
-    hosts allow =
+    hosts allow =  
   
 # Creating Samba User
 $ sudo smbpasswd -a pi
